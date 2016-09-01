@@ -1,1 +1,1 @@
-![](https://www.google.com/search?q=images&biw=1164&bih=541&source=lnms&tbm=isch&sa=X&ved=0ahUKEwji6JfdjO3OAhVV82MKHSPkCFcQ_AUIBigB#imgrc=SvTThfUyuyvWaM%3A)Welcome to the Real-Time-Big-Data-Analytics-Assignments wiki!
+Lab Assignment 1
