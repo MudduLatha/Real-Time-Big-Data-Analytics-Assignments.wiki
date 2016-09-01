@@ -7,4 +7,4 @@
 [[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Documentation/InputTextFile.PNG]]
 
 
-[[]]
+[[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Documentation/OutputFile.PNG]]
