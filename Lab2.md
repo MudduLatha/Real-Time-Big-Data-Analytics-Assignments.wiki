@@ -1,8 +1,10 @@
-Question:
+**Question:**
 
-Description:
+Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
 
-Transformations:
+**Description:**
+
+**Transformations:**
 
 **Map:**
 The Map transformation in spark, the input is given by passing elements as a function where the map transformation returns a distributed dataset.
