@@ -32,24 +32,4 @@ This will run a function on each element of the dataset. This action is usually 
 
 [[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment2/Documentation/Assignment2Output.JPG]]
 
-
-
-
-	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment2/Documentation/Assignment2MapReduce.PNG]]
