@@ -4,7 +4,7 @@
 
 [[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment4/Documentation/Picture1.PNG]]
 
-[[]]
+[[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment4/Documentation/Picture2.PNG]]
 
 [[]]
 
