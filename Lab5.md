@@ -4,6 +4,8 @@ Implement a video application similar to Lab 4 for an interesting use-case relat
 
 **Screen Shots:**
 
+[[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment5/Documentation/Lab5.PNG]]
+
 **Panopto Video:**
 
 https://blackboard.umkc.edu/webapps/ppto-PanoptoCourseTool-bb_bb60/Content.jsp?course_id=_144430_1
