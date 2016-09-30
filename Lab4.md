@@ -9,6 +9,11 @@
 [[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment4/Documentation/Picture2.PNG]]
 
 
+**Panopto Video:**
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=919ee257-095a-49f8-a356-b2aee932d6fa
+
+
 
 [[https://github.com/MudduLatha/Real-Time-Big-Data-Analytics-Assignments/blob/master/Assignment4/Documentation/Picture3.PNG]]
 
